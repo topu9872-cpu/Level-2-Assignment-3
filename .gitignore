@@ -1,7 +1,0 @@
-dependencies/
-tools/
-node-install.log
-
-# Installers and logs
-*.exe
-*install.log
